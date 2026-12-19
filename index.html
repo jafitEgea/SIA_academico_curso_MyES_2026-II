@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIA-Académico · Mesa de mantenimiento</title>
+  <meta name="description" content="Prototipo del Sistema de Gestión de Tickets de Mantenimiento y Diagnóstico Evolutivo de SIA-Académico Legacy v3.4 (Taller 4).">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Ir al contenido</a>
+  <div class="shell">
+    <nav class="sidebar" aria-label="Principal">
+      <a class="brand" href="#/tablero">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>SIA-Académico</strong>
+          <span>Mesa de mantenimiento v3.4</span>
+        </span>
+      </a>
+      <ul class="nav">
+        <li><a href="#/tablero" data-nav="tablero"><span class="nav-ico" aria-hidden="true">◐</span><span>Inicio</span></a></li>
+        <li><a href="#/bandeja" data-nav="bandeja"><span class="nav-ico" aria-hidden="true">≡</span><span>Tickets</span></a></li>
+        <li><a href="#/nuevo" data-nav="nuevo"><span class="nav-ico" aria-hidden="true">+</span><span>Nuevo ticket</span></a></li>
+        <li><a href="#/scm" data-nav="scm"><span class="nav-ico" aria-hidden="true">⇄</span><span>Gestión de configuración</span></a></li>
+      </ul>
+      <div class="sidebar-foot">
+        <p class="sidebar-note">Datos simulados en este navegador. Nada se envía a un servidor.</p>
+        <button type="button" class="btn btn-quiet" id="reset-demo">Reiniciar demo</button>
+      </div>
+    </nav>
+    <main id="app" class="main" tabindex="-1"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/rules.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views/tablero.js"></script>
+  <script src="js/views/bandeja.js"></script>
+  <script src="js/views/nuevo.js"></script>
+  <script src="js/views/detalle.js"></script>
+  <script src="js/views/scm.js"></script>
+  <script src="js/router.js"></script>
+</body>
+</html>
